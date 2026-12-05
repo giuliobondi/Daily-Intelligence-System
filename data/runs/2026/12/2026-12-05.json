@@ -1,0 +1,24 @@
+{
+  "active_sources": 14,
+  "collection_window": [
+    "2026-12-04T14:40:25.673891+00:00",
+    "2026-12-05T14:40:25.673891+00:00"
+  ],
+  "completed_at": "2026-12-05T14:40:25.673891+00:00",
+  "displayed_items": 5,
+  "duplicate_items": 4,
+  "empty_sources": 0,
+  "failed_sources": 2,
+  "invalid_items": 1,
+  "raw_items": 1648,
+  "run_id": "20261205T144025Z",
+  "started_at": "2026-12-05T14:40:25.673891+00:00",
+  "status": "degraded",
+  "successful_sources": 12,
+  "valid_items": 1647,
+  "warnings": [
+    "Source tech_eu failed: Remote feed returned HTTP 403: https://tech.eu/feed/",
+    "Source google_deepmind_news failed: Could not parse source 'google_deepmind_news': <unknown>:2:0: not well-formed (invalid token)",
+    "1 invalid record(s) excluded"
+  ]
+}
