@@ -1,0 +1,23 @@
+{
+  "active_sources": 14,
+  "collection_window": [
+    "2026-12-19T11:06:34.342434+00:00",
+    "2026-12-20T11:06:34.342434+00:00"
+  ],
+  "completed_at": "2026-12-20T11:06:34.342434+00:00",
+  "displayed_items": 2,
+  "duplicate_items": 1,
+  "empty_sources": 0,
+  "failed_sources": 2,
+  "invalid_items": 0,
+  "raw_items": 1764,
+  "run_id": "20261220T110634Z",
+  "started_at": "2026-12-20T11:06:34.342434+00:00",
+  "status": "degraded",
+  "successful_sources": 12,
+  "valid_items": 1764,
+  "warnings": [
+    "Source tech_eu failed: Remote feed returned HTTP 403: https://tech.eu/feed/",
+    "Source lavoce_imprese failed: Could not retrieve remote feed 'https://lavoce.info/archives/category/argomenti/imprese/feed/': timed out"
+  ]
+}
