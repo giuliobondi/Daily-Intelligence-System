@@ -1,0 +1,24 @@
+{
+  "active_sources": 14,
+  "collection_window": [
+    "2026-12-23T12:45:40.813877+00:00",
+    "2026-12-24T12:45:40.813877+00:00"
+  ],
+  "completed_at": "2026-12-24T12:45:40.813877+00:00",
+  "displayed_items": 6,
+  "duplicate_items": 3,
+  "empty_sources": 0,
+  "failed_sources": 3,
+  "invalid_items": 0,
+  "raw_items": 1680,
+  "run_id": "20261224T124540Z",
+  "started_at": "2026-12-24T12:45:40.813877+00:00",
+  "status": "degraded",
+  "successful_sources": 11,
+  "valid_items": 1680,
+  "warnings": [
+    "Source istat_press_en failed: Could not retrieve remote feed 'https://www.istat.it/en/documents/press-release/feed/': timed out",
+    "Source tech_eu failed: Remote feed returned HTTP 403: https://tech.eu/feed/",
+    "Source google_deepmind_news failed: Could not parse source 'google_deepmind_news': <unknown>:2:0: not well-formed (invalid token)"
+  ]
+}
