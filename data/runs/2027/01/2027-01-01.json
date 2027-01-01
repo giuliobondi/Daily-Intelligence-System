@@ -1,0 +1,22 @@
+{
+  "active_sources": 14,
+  "collection_window": [
+    "2026-12-31T13:55:39.234677+00:00",
+    "2027-01-01T13:55:39.234677+00:00"
+  ],
+  "completed_at": "2027-01-01T13:55:39.234677+00:00",
+  "displayed_items": 2,
+  "duplicate_items": 5,
+  "empty_sources": 0,
+  "failed_sources": 1,
+  "invalid_items": 0,
+  "raw_items": 1802,
+  "run_id": "20270101T135539Z",
+  "started_at": "2027-01-01T13:55:39.234677+00:00",
+  "status": "degraded",
+  "successful_sources": 13,
+  "valid_items": 1802,
+  "warnings": [
+    "Source tech_eu failed: Remote feed returned HTTP 403: https://tech.eu/feed/"
+  ]
+}
